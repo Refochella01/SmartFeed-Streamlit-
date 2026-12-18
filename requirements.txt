@@ -7,3 +7,4 @@ joblib
 pulp
 google-genai
 plotly
+python-dotenv
