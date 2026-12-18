@@ -1,0 +1,4 @@
+Model,CV_MAE (kg/hr),CV_RMSE (kg/hr),CV_R2,Test_MAE (kg/hr),Test_RMSE (kg/hr),Test_R2,Proyeksi_BobotAkhir_MAE (kg),Proyeksi_BobotAkhir_R2
+Random Forest Regressor,0.2814,0.3556,0.3949,0.295,0.3699,0.3627,5.63,0.9848
+XGBoost Regressor,0.282,0.3572,0.3899,0.2939,0.3687,0.3669,5.66,0.9849
+Linear Regression,0.3097,0.3894,0.2739,0.3105,0.3928,0.2812,6.25,0.9815

@@ -1,0 +1,17 @@
+# File rahasia / API key (WAJIB)
+.env
+.streamlit/secrets.toml
+streamlit/secrets.toml
+
+# Virtual environment & cache Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# File sementara Jupyter Notebook
+.ipynb_checkpoints/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db

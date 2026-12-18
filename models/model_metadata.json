@@ -1,0 +1,40 @@
+{
+  "best_model_name": "Random Forest Regressor",
+  "target_column": "ADG",
+  "feature_columns": [
+    "START_WEIGHT",
+    "AMOUNT_DAYS",
+    "ADS",
+    "TOTAL_DAYS",
+    "ATTENDANCE_RATE",
+    "TEMP_AVG",
+    "RAIN_AVG",
+    "HUM_REL_AVG",
+    "NDVI",
+    "THI"
+  ],
+  "feature_defaults": {
+    "START_WEIGHT": 321.0,
+    "AMOUNT_DAYS": 20.0,
+    "ADS": 372.7273,
+    "TOTAL_DAYS": 4.0,
+    "ATTENDANCE_RATE": 0.16,
+    "TEMP_AVG": 24.4346,
+    "RAIN_AVG": 3.1182,
+    "HUM_REL_AVG": 71.4929,
+    "NDVI": 0.2744,
+    "THI": 72.9735
+  },
+  "metrics": {
+    "Model": "Random Forest Regressor",
+    "CV_MAE (kg/hr)": 0.2814,
+    "CV_RMSE (kg/hr)": 0.3556,
+    "CV_R2": 0.3949,
+    "Test_MAE (kg/hr)": 0.295,
+    "Test_RMSE (kg/hr)": 0.3699,
+    "Test_R2": 0.3627,
+    "Proyeksi_BobotAkhir_MAE (kg)": 5.63,
+    "Proyeksi_BobotAkhir_R2": 0.9848
+  },
+  "training_samples": 384
+}

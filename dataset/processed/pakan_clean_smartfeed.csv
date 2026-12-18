@@ -1,0 +1,8 @@
+Kategori,Bahan_Pakan,Sub_Tabel_Varian,DM_persen,CP_persen_DM,CF_persen_DM,TDN_persen_DM,ME_MJ_kg_DM,ME_Mcal_kg_DM,Ca_persen_DM,P_persen_DM,Harga_Rp_kg_AsFed,Harga_Rp_kg_DM
+Hijauan,Rumput Gajah / Odot,"Elephant grass (Pennisetum purpureum), aerial part, fresh",17.9,9.7,36.1,54.2,8.2,1.96,0.36,0.29,500,2793
+Hijauan,Jerami Padi,Rice straw,92.8,4.2,35.1,38.3,5.8,1.386,0.29,0.09,700,754
+Konsentrat,Dedak Padi / Bekatul,"Rice bran, fibre 11-20%",90.2,12.7,16.3,66.8,10.1,2.414,0.07,1.38,3500,3880
+Konsentrat,Onggok Singkong,"Cassava pomace, dehydrated",89.0,2.4,17.2,50.9,7.7,1.84,0.74,0.04,2200,2472
+Konsentrat,Bungkil Kedelai / SBM,"Soybean meal, type 48 and similar",88.0,52.6,6.8,87.9,13.3,3.179,0.38,0.71,9500,10795
+Konsentrat,Bungkil Kelapa / Kopra,"Coconut, copra, oilmeal, expeller extraction",91.5,22.4,14.2,84.6,12.8,3.059,0.12,0.58,5500,6011
+Konsentrat,Jagung Pipil / Giling,"Maize grain, Asia and Australasia",87.2,9.7,2.6,89.3,13.5,3.227,0.07,0.34,5800,6651

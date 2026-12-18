@@ -1,0 +1,25 @@
+Jenis_Konsentrat,Nutrien,Min,Max,Unit
+Konsentrat Induk,Abu,,12.0,%
+Konsentrat Induk,Bahan Kering,86.0,,%
+Konsentrat Induk,Fosfor,0.6,0.8,%
+Konsentrat Induk,Kalsium,0.8,1.2,%
+Konsentrat Induk,Lemak Kasar,,6.0,%
+Konsentrat Induk,NDF,,35.0,%
+Konsentrat Induk,Protein Kasar,12.0,,%
+Konsentrat Induk,TDN,65.0,,%
+Konsentrat Pejantan,Abu,,12.0,%
+Konsentrat Pejantan,Bahan Kering,86.0,,%
+Konsentrat Pejantan,Fosfor,0.3,0.6,%
+Konsentrat Pejantan,Kalsium,0.6,0.8,%
+Konsentrat Pejantan,Lemak Kasar,,6.0,%
+Konsentrat Pejantan,NDF,,35.0,%
+Konsentrat Pejantan,Protein Kasar,12.0,,%
+Konsentrat Pejantan,TDN,65.0,,%
+Konsentrat Penggemukan,Abu,,12.0,%
+Konsentrat Penggemukan,Bahan Kering,86.0,,%
+Konsentrat Penggemukan,Fosfor,0.4,0.8,%
+Konsentrat Penggemukan,Kalsium,0.6,1.2,%
+Konsentrat Penggemukan,Lemak Kasar,,7.0,%
+Konsentrat Penggemukan,NDF,,35.0,%
+Konsentrat Penggemukan,Protein Kasar,13.0,,%
+Konsentrat Penggemukan,TDN,68.0,,%
