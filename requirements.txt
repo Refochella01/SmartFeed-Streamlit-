@@ -8,3 +8,4 @@ pulp
 google-genai
 plotly
 python-dotenv
+streamlit==1.66.1
